@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 51.3 (57544) - http://www.bohemiancoding.com/sketch -->
+    <title>menu-icon-hover</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="menu-icon-hover" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect fill="#FFFFFF" x="0" y="0" width="48" height="48"></rect>
+        <path d="M12,24 L36,24" id="Line-Copy-2" stroke="#5544CC" stroke-width="2"></path>
+        <path d="M12,15 L36,15" id="Line-Copy-3" stroke="#5544CC" stroke-width="2"></path>
+        <path d="M12,33 L36,33" id="Line-Copy-4" stroke="#5544CC" stroke-width="2"></path>
+    </g>
+</svg>

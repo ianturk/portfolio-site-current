@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="26px" height="26px" viewBox="0 0 26 26" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:sketch="http://www.bohemiancoding.com/sketch/ns">
+    <!-- Generator: Sketch 3.4.2 (15857) - http://www.bohemiancoding.com/sketch -->
+    <title>Artboard 3</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" sketch:type="MSPage">
+        <g id="Artboard-3" sketch:type="MSArtboardGroup" stroke-linecap="square" stroke="#000000">
+            <g id="icon" sketch:type="MSLayerGroup" transform="translate(0.000000, 1.000000)">
+                <path d="M0.5,0.232271539 L0.5,22.9948824" id="Line" sketch:type="MSShapeGroup"></path>
+                <path d="M1.23558058,0.232271539 L24.3224778,22.9948824" id="Line" sketch:type="MSShapeGroup"></path>
+                <path d="M12.5,1 L12.5,10.7554047" id="Line" sketch:type="MSShapeGroup"></path>
+                <path d="M13.2355806,11.5 L18.5,11.5" id="Line" sketch:type="MSShapeGroup"></path>
+                <path d="M1.23558058,22.9948824 L12.5434486,0.232271539" id="Line" sketch:type="MSShapeGroup"></path>
+                <path d="M12.2355806,0.232271539 L24.0146098,22.9948824" id="Line" sketch:type="MSShapeGroup"></path>
+            </g>
+        </g>
+    </g>
+</svg>

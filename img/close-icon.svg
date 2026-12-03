@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 51.3 (57544) - http://www.bohemiancoding.com/sketch -->
+    <title>close-icon</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="close-icon" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <path d="M13,13 L35,35" id="Line-Copy-5" stroke="#FFFFFF" stroke-width="2"></path>
+        <path d="M13,35 L35,13" id="Line-Copy-6" stroke="#FFFFFF" stroke-width="2"></path>
+    </g>
+</svg>
